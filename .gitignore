@@ -1,0 +1,14 @@
+Certs/*.cer
+Certs/*.crt
+Certs/*.pem
+Certs/*.key
+Certs/*.p12
+Certs/*.pfx
+Certs/Client/*.cert.pem
+Certs/Client/*.csr.pem
+Certs/Client/*.key.pem
+Certs/Client/*.p12
+Certs/Root/caCert.pem
+Certs/Root/caKey.pem
+Certs/Root/caCert.srl
+Credentials.txt
